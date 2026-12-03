@@ -31,7 +31,7 @@ from redcap import Project
 
 # Definitions #
 # Constants #
-DEFAULT_KEY_FILE = Path(__file__).parent.joinpath("redcap_key.toml")
+DEFAULT_KEY_FILE = Path(__file__).parent.joinpath("secret_redcap_key.toml")
 
 
 # Classes #

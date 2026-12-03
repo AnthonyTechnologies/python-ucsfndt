@@ -37,13 +37,13 @@ def tmp_dir(tmpdir):
 
 # Classes #
 class TestPiaImporter(abc.ABC):
-    mxbids_path = Path("/Users/changlab/Documents/JasperNAS/root_store/updated_subjects")
-    pia_path = Path("/Users/changlab/Documents/ChangServer/data_store2/imaging/subjects")
+    mxbids_path = Path("/Users/anthonyfong/Documents/JasperNAS/root_store/epilepsy_subjects")
+    pia_path = Path("/Users/anthonyfong/Documents/ChangServer/data_store2/imaging/subjects")
 
 
     def test_instance_creation(self, *args, **kwargs):
 
-        dataset = Dataset(self.mxbids_path, mode="w", load=True)
+        dataset = Dataset(self.mxbids_path, mode="w", load_subjects=True)
 
         subject_maps = [
             ImportInnerMap(s.name, None, "Pia", f"EC{s.name[2:].lstrip('0')}", None) for s in dataset.subjects.values()
